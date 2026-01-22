@@ -1,0 +1,26 @@
+unmanaged implementation in class zbp_beam_report_final_rap unique;
+strict ( 2 );
+
+define behavior for ZBEAM_REPORT_FINAL_RAP //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Plant, Sno, Issubatch, Quantity, Uom, Beamno, Noofpcs, Beamlength, PostingDate, ManufacturingOrder, Salesdoc, Soitem, Partyname, Totalqty, YY1_GreigeWidth1_PRD, Storageloc, RecLoc, Materialdocument, Material, MatDes, Routeno,
+  ProductionUnit, ActualDeliveredQuantity, MfgOrderPlannedTotalQty, mat_doc311, TotalreqQuantity;
+
+  action DeleteLot;
+
+
+}
+
+//define behavior for ZBEAM_REPORT_FINAL_RAP
+//  persistent table zbeam_creat_tab
+//  lock master
+//  delete
+//  implemented by class ZBP_ZBEAM_REPORT_FINAL_RAP unique;

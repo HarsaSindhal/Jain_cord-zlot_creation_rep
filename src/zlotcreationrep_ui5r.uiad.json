@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZLot Creation Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zlotcreationreport"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5B15C77D800A3730CBD63BB1C7565A759779FAD3_TM",
+    "semanticObject": "ZLOTCREATIONREP",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5B15C77D800A3730CBD63BB1C7565A759779FAD3_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZLot Creation Report",
+        "subtitle": "New"
+      }
+    }
+  ]
+}

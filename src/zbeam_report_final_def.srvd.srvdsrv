@@ -1,0 +1,5 @@
+@EndUserText.label: 'ZBEAM_REPORT_FINAL_DEF'
+define service ZBEAM_REPORT_FINAL_DEF {
+  expose ZBEAM_REPORT_FINAL_RAP as LotCreationReport;
+  expose ZBEAM_REPORT_FINAL_CDS;
+}
